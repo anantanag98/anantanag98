@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+I am Anantanag Ulpenar
+I am aspiring Data Scientist with hands-on experience in Python, SQL, and Machine Learning  
+Building projects in data analysis, visualization, and predictive modeling
 <!--
 **anantanag98/anantanag98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
